@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>裕卿慕网络 - 官方网站</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: "Microsoft YaHei", sans-serif;
+    background: #0b1120;
+    color: #fff;
+    overflow-x: hidden;
+}
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(10,15,35,0.7);
+    backdrop-filter: blur(10px);
+    padding: 15px 40px;
+    z-index: 1000;
+}
+header h1 { display: inline-block; font-size: 22px; }
+nav { float: right; }
+nav a {
+    margin-left: 20px;
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+nav a:hover { color: #4adeff; }
+
+.banner {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle at center, #1e3a8a, #020617);
+}
+.banner h2 {
+    font-size: 48px;
+    background: linear-gradient(90deg,#4adeff,#60a5fa);
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: glow 3s infinite alternate;
+}
+.banner p { margin-top: 20px; color: #aaa; }
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #4adeff; }
+    to { text-shadow: 0 0 30px #60a5fa; }
+}
+
+.section {
+    padding: 100px 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+.section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    min-width: 260px;
+    padding: 25px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    transition: 0.4s;
+    backdrop-filter: blur(10px);
+}
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 25px rgba(74,222,255,0.3);
+}
+.card h3 {
+    margin-bottom: 10px;
+    color: #4adeff;
+}
+
+ul { line-height: 2; }
+
+.contact p {
+    text-align: center;
+    margin: 10px 0;
+}
+
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 30px;
+    color: #777;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>裕卿慕网络</h1>
+    <nav>
+        <a href="#about">关于</a>
+        <a href="#advantage">优势</a>
+        <a href="#services">业务</a>
+        <a href="#cases">案例</a>
+        <a href="#news">新闻</a>
+        <a href="#contact">联系</a>
+    </nav>
+</header>
+
+<div class="banner">
+    <div>
+        <h2>企业数字化 · 智能系统解决方案</h2>
+        <p>专注SaaS、ERP与云计算技术服务</p>
+    </div>
+</div>
+
+<div id="about" class="section fade-in">
+    <h2>关于公司</h2>
+    <p>
+        裕卿慕网络是一家专注于企业数字化转型的技术服务公司，
+        致力于为企业提供SaaS平台开发、ERP系统定制、数据架构设计及云计算解决方案。
+        我们以技术驱动业务增长，帮助客户实现高效、智能化运营。
+    </p>
+</div>
+
+<div id="advantage" class="section fade-in">
+    <h2>公司优势</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>架构能力强</h3>
+            <p>精通分布式系统与微服务架构设计。</p>
+        </div>
+        <div class="card">
+            <h3>行业经验丰富</h3>
+            <p>服务多个行业企业数字化升级。</p>
+        </div>
+        <div class="card">
+            <h3>高可扩展性</h3>
+            <p>系统设计支持企业长期发展。</p>
+        </div>
+    </div>
+</div>
+
+<div id="services" class="section fade-in">
+    <h2>业务范围</h2>
+    <ul>
+        <li>SaaS平台开发与部署</li>
+        <li>ERP / CRM 企业管理系统定制</li>
+        <li>数据架构设计与数据中台建设</li>
+        <li>云计算解决方案（私有云 / 混合云）</li>
+        <li>企业数字化转型咨询</li>
+    </ul>
+</div>
+
+<div id="cases" class="section fade-in">
+    <h2>案例展示</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>SaaS管理平台</h3>
+            <p>为企业打造统一业务管理平台，实现多端协同。</p>
+        </div>
+        <div class="card">
+            <h3>ERP系统定制</h3>
+            <p>整合财务、供应链与人力资源，提高管理效率。</p>
+        </div>
+        <div class="card">
+            <h3>数据中台建设</h3>
+            <p>打通企业数据孤岛，实现数据驱动决策。</p>
+        </div>
+    </div>
+</div>
+
+<div id="news" class="section fade-in">
+    <h2>公司新闻</h2>
+    <ul>
+        <li>2026：推出新一代SaaS解决方案</li>
+        <li>2026：完成多个企业数字化项目交付</li>
+        <li>2025：数据中台产品正式上线</li>
+    </ul>
+</div>
+
+<div id="contact" class="section contact fade-in">
+    <h2>联系我们</h2>
+    <p>邮箱：contact@yuqingmu.com</p>
+    <p>电话：400-888-8888</p>
+    <p>地址：中国重庆市渝中区互联网产业园</p>
+</div>
+
+<footer>
+    <p>© 2026 裕卿慕网络 版权所有</p>
+    <p>
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" style="color:#777;">
+        渝ICP备2025058695号-56
+    </a>
+</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+});
+document.querySelectorAll('.fade-in').forEach(el => {
+    observer.observe(el);
+});
+</script>
+
+</body>
+</html>
